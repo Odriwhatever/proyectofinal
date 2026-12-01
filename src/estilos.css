@@ -1,0 +1,126 @@
+.Padre{
+    background-color: yellow;
+    display: grid;
+    grid-gap: 5x;
+    grid-template-columns:3fr 1fr ;
+    grid-template-rows: 1 fr 1fr 5fr 1fr ;
+    grid-template-areas: "c1 c1"
+                         "c2 c2"
+                         "c3 c4" 
+                         "c5 c5";
+}
+.c1{
+    background-color: rgb(90, 18, 21);
+    color: white;
+    grid-area: c1;
+    padding: 5px;
+}
+.c1 h1{
+    margin: 5px;
+    color: aliceblue;
+}
+.c2{
+    background-color: rgb(3, 27, 3);
+    color: white;
+    grid-area: c2;
+    padding: 3px;
+}
+.c3{
+    background-color: rgb(170, 144, 78);
+    color: white;
+    grid-area: c3;
+}
+.c4{
+    background-color: ghostwhite;
+    color: black;
+    grid-area: c4;
+}
+.c5{
+    background-color: rgb(90, 18, 21);
+    color: white;
+    grid-area: c5;
+    padding: 5px;
+    text-align: left;
+}
+.c5 h2{
+    color: beige;
+}
+.car h2{
+    color: rgb(99, 50, 16);
+}
+.inicio{
+    background-color: beige;
+}
+.caja1{
+    background-color: orchid;
+}
+.caja2{
+    background-color: orchid;
+}
+.caja3{
+    background-color: orchid;
+}
+.gri {
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+        "gri1 gri2"
+        "gri3 gri4"
+        "gri5 gri6"
+        "gri7 gri8";
+}
+
+.gri1 {
+    grid-area: gri1;
+}
+
+.gri2 {
+    grid-area: gri2;
+}
+
+.gri3 {
+    grid-area: gri3;
+}
+
+.gri4 {
+    grid-area: gri4;
+}
+
+.gri5 {
+    grid-area: gri5;
+}
+
+.gri6 {
+    grid-area: gri6;
+}
+
+.gri7 {
+    grid-area: gri7;
+}
+
+.gri8 {
+    grid-area: gri8;
+}
+
+.gri img {
+    width: 270px;
+    height: 200px;
+    object-fit: cover;
+}
+h1{
+    color: beige;
+}
+.contenido1 {
+    text-align: center;
+    padding: 20px;
+}
+
+.contenido1 p {
+    font-size: 20px;
+}
+
+.contenido1 button {
+    margin: 10px;
+}
